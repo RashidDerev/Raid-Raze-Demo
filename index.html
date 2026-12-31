@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Raid &amp; Raze — Download the Windows demo</title>
+  <meta name="description" content="Captain a pirate ship, tear down the walls of 20 island forts and lead the landing. Download the 30-minute Windows demo by Rashid Derev.">
+  <meta name="theme-color" content="#06192d">
+  <meta property="og:title" content="Raid &amp; Raze — Play the 30-minute demo">
+  <meta property="og:description" content="Choose a fort, fire the cannons and lead your crew ashore. Windows x64 · Play offline.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/RashidDerev/Raid-Raze-Demo/main/title.jpg">
+  <meta property="og:type" content="website">
+  <link rel="preload" href="cover.jpg" as="image">
+  <style>
+    * { box-sizing:border-box }
+    body { margin:0; background:#06192d; color:#fff5db; font:17px/1.55 "Segoe UI",Arial,sans-serif }
+    a { color:#ffd577; text-underline-offset:4px }
+    a:hover { color:white }
+    a:focus-visible,button:focus-visible { outline:3px solid white; outline-offset:6px }
+    .hero { position:relative; isolation:isolate; background:#06192d }
+    .hero::before,.hero::after { content:""; position:absolute; inset:0; z-index:-1 }
+    .hero::before { background:url(cover.jpg) 66% 28% /cover no-repeat }
+    .hero::after { background:linear-gradient(0deg,#06192d 0%,transparent 23%),linear-gradient(65deg,#04162dfc 3%,#052447cb 30%,#143a6033 51%,transparent 66%) }
+    .pitch { width:min(52%,980px); display:flex; flex-direction:column; justify-content:center; align-items:center; min-height:clamp(596px,48vw,880px); padding:4vw 0 7vw; text-align:center }
+    h1 { width:85%; max-width:720px; margin:0; line-height:0; filter:drop-shadow(0 8px 12px #04132b75) }
+    h1 img { width:100%; height:auto }
+    .pitch p { font:600 clamp(19px,1.6vw,28px)/1.36 Georgia,serif; max-width:23em; padding:0 15px; margin:1em 0 1.25em; text-shadow:0 2px 6px #00132a,0 0 20px #00132a }
+    .download { display:inline-flex; gap:.6em; align-items:center; justify-content:center; background:linear-gradient(#ffe69b,#ffbf39 55%,#fc9c16); padding:.62em 1.6em; color:#40200d; text-decoration:none; font:700 clamp(23px,2.1vw,34px)/1.2 Georgia,serif; text-shadow:0 1px #ffeba1; border:2px solid #ffecaa; border-radius:14px; box-shadow:inset 0 -3px #d47520,0 4px #793c12,0 8px 22px #0009; transition:transform .15s }
+    .download svg { width:1em; height:1em }
+    .download:hover { color:#40200d; filter:brightness(1.09); transform:translateY(-2px) }
+    .file { margin-top:1.4em; font-size:clamp(14px,1.15vw,19px); font-weight:600; text-shadow:0 2px 4px #06192d }
+    .file span { padding:0 .4em; color:#ffce60 }
+    .pitch p { text-wrap:balance }
+    .content { position:relative; width:min(90%,1240px); margin:-2vw auto 0 }
+    .gallery { display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(12px,2vw,30px) }
+    figure { margin:0 }
+    figure a { display:block; border-radius:11px; overflow:hidden; border:1px solid #e1b76580; box-shadow:0 5px 17px #0005; cursor:zoom-in }
+    figure a:hover { border-color:#ffce60 }
+    figure img { width:100%; height:auto; display:block }
+    figcaption { margin-top:12px; text-align:center; font:bold clamp(16px,1.45vw,23px)/1.25 Georgia,serif }
+    .launch { display:grid; gap:5%; grid-template-columns:1fr 1fr; margin:clamp(30px,4vw,62px) auto; padding:30px 0; border-block:1px solid #7492a852 }
+    h2 { font:700 25px Georgia,serif; margin:0 0 .45em; color:#ffd577 }
+    .launch p { margin:0; color:#d5e4ed; max-width:59ch }
+    strong { color:#fff5db }
+    footer { padding:0 0 35px; display:flex; gap:18px; justify-content:space-between; font-size:15px; color:#b6cfe2 }
+    footer b { letter-spacing:2px; color:#fff5db }
+    dialog { background:transparent; border:0; padding:0; max-width:96vw; overflow:visible }
+    dialog::backdrop { background:#020b17ed }
+    dialog img { display:block; max-width:96vw; max-height:85vh; border-radius:7px }
+    dialog button { display:block; margin:16px auto 0; border:1px solid #ffd577; background:#071b31; color:#fff5db; font:inherit; cursor:pointer; padding:6px 22px; border-radius:8px }
+    @media(min-width:1880px) { .pitch { margin-left:calc(25% - 470px); padding:74px 0 130px } }
+    @media(max-width:850px) {
+      .hero::before { inset:0 0 auto; height:clamp(345px,84vw,550px); background-position:89% 15%; mask-image:linear-gradient(black 52%,transparent 100%) }
+      .hero::after { display:none }
+      .pitch { width:100%; min-height:0; padding:clamp(190px,50vw,310px) 0 36px }
+      h1 { width:min(92%,450px) }
+      .pitch p { margin:.85em 0 1.1em }
+      .content { margin:0 auto }
+      .launch { grid-template-columns:1fr; gap:24px; margin:32px 0 }
+      footer { flex-wrap:wrap }
+    }
+    @media(max-width:610px) {
+      .gallery { grid-template-columns:1fr; gap:24px }
+      figcaption { font-size:21px }
+      footer { flex-direction:column; gap:6px }
+      .download { padding-inline:1.1em }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <section class="hero" aria-labelledby="game">
+    <div class="pitch">
+      <h1 id="game"><img src="logo.webp" width="1140" height="534" alt="Raid &amp; Raze"></h1>
+      <p>Choose your target among 20 island forts. Break through the walls with cannon fire and lead your crew ashore.</p>
+      <a class="download" href="https://github.com/RashidDerev/Raid-Raze-Demo/releases/latest/download/Raid-and-Raze-Demo-Windows-x64.zip">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg>
+        Download demo
+      </a>
+      <div class="file">Windows x64 <span>·</span> 183 MB ZIP <span>·</span> 30 minutes</div>
+    </div>
+  </section>
+  <div class="content">
+    <section class="gallery" aria-label="Gameplay screenshots">
+      <figure><a href="chart.jpg"><img width="1600" height="900" src="chart.jpg" alt="Island forts and a course plotted on the campaign chart"></a><figcaption>Plot your course</figcaption></figure>
+      <figure><a href="deck.jpg"><img width="1600" height="900" src="deck.jpg" alt="The crew on deck approaching Lemon Fort"></a><figcaption>Take the helm</figcaption></figure>
+      <figure><a href="cannon.jpg"><img width="1600" height="900" src="cannon.jpg" alt="The ship’s cannon aimed at a stone gateway"></a><figcaption>Fire at the gates</figcaption></figure>
+    </section>
+    <section class="launch">
+      <div>
+        <h2>Play offline</h2>
+        <p>Extract the ZIP and run <strong>RaidAndRazeDemo.exe</strong>. No installation or Steam account is required. Choose from 15 languages in <strong>Options → Language</strong>. Each launch gives you 30 minutes, starting on the chart.</p>
+      </div>
+      <div>
+        <h2>Your first raid</h2>
+        <p>Select <strong>Play Game</strong>, then press <strong>Enter</strong> to sail the suggested route. Walk up to the cannon with <strong>W A S D</strong> and press <strong>E</strong>. Aim with the mouse, left-click to fire and press <strong>G</strong> to land the crew.</p>
+      </div>
+    </section>
+    <footer><b>RASHID DEREV</b><span>Single player · Keyboard and mouse · Vulkan graphics</span><a href="https://github.com/RashidDerev/Raid-Raze-Demo/releases/latest">Release details &amp; checksum</a></footer>
+  </div>
+</main>
+<dialog aria-label="Gameplay screenshot"><img alt=""><form method="dialog"><button>Close</button></form></dialog>
+<script>
+  const viewer = document.querySelector('dialog')
+  if (viewer.showModal) {
+    document.querySelectorAll('figure a').forEach(link => link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+      event.preventDefault()
+      const shot = viewer.querySelector('img')
+      shot.src = link.href
+      shot.alt = link.firstElementChild.alt
+      viewer.showModal()
+    }))
+    viewer.addEventListener('click', event => { if (event.target === viewer) viewer.close() })
+  }
+</script>
+</body>
+</html>
